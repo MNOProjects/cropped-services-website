@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://croppedservices.co.uk/sitemap.xml
